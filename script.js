@@ -2488,7 +2488,7 @@ JSON.parse() → converts JSON string to Object
 JSON.stringify() → converts Object to JSON string  
 
 Example:
-const obj = JSON.parse('{"name":"busthu"}');
+const obj = JSON.parse('{"name":"jhon"}');
 const str = JSON.stringify(obj);
         `,
     malayalam: `
@@ -2496,7 +2496,7 @@ JSON.parse() → JSON string നെ Object ആക്കുന്നു
 JSON.stringify() → Object നെ JSON string ആക്കുന്നു  
 
 ഉദാഹരണം:
-const obj = JSON.parse('{"name":"busthu"}');
+const obj = JSON.parse('{"name":"jhon"}');
 const str = JSON.stringify(obj);
         `,
   },
@@ -3289,6 +3289,7 @@ ${content.malayalam}`;
   });
 });
  
+
 
 
 
